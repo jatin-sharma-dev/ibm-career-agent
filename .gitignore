@@ -1,0 +1,15 @@
+# Credentials and Secrets
+.env
+credentials.yaml
+
+# Local Databases and Environments
+venv/
+chroma_db/
+documents/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# OS specific files
+.DS_Store

@@ -1,0 +1,9 @@
+streamlit
+streamlit-authenticator
+ibm-watsonx-ai
+langchain-huggingface
+langchain-chroma
+python-dotenv
+pyyaml
+sentence-transformers
+pypdf
